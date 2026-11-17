@@ -1,0 +1,25 @@
+{
+ "files": {
+  "domainnet_manifest.json": {
+   "bytes": 6837169,
+   "registered": "2026-11-11T14:47:31",
+   "sha256": "56542d464dfa98521b7ffda718ef5c8476470c6f84a143354a79d5e7fd806de3"
+  },
+  "domainnet_selected_images.csv": {
+   "bytes": 24044554,
+   "registered": "2026-11-11T14:47:31",
+   "sha256": "7451824a84976d29519c1c2615aa6bcd2e6c5ba1adad331ff561beefa1fb5038"
+  },
+  "miniimagenet_selected_images.csv": {
+   "bytes": 11611253,
+   "registered": "2026-11-11T10:10:59",
+   "sha256": "a578fe14144b85c1a20140a09d7797f0da76ecd7d73f412892ba67f86710b940"
+  },
+  "miniimagenet_timm_v1.json": {
+   "bytes": 2518994,
+   "registered": "2026-11-11T10:10:59",
+   "sha256": "fd28320c0a09a67650c9eeaa81ac83b4f22b325541aed3c82278557652ba9c62",
+   "status": "FINAL (promoted 2026-11-11 14:52): all 60,000 images are the exact Ravi & Larochelle ILSVRC-2012 originals; 59,999 byte-identical to ILSVRC/imagenet-1k@49e2ee2, the 60,000th (n04596742_4225.JPEG) is a known CMYK original that ILSVRC/imagenet-1k re-encoded to RGB. Content unchanged."
+  }
+ }
+}

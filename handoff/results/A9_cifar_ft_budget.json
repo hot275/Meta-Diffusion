@@ -1,0 +1,38 @@
+{
+ "chosen": {
+  "1": {
+   "steps": 25,
+   "lr_weights": 1e-05,
+   "mean_sw": 0.24198081468542418
+  },
+  "5": {
+   "steps": 25,
+   "lr_weights": 0.0001,
+   "mean_sw": 0.17933683097362518
+  },
+  "20": {
+   "steps": 400,
+   "lr_weights": 1e-05,
+   "mean_sw": 0.15622186350325742
+  }
+ },
+ "selected_on": "val",
+ "selection_classes": [
+  3,
+  6,
+  7,
+  9
+ ],
+ "checkpoint": "cifar_ds3_step50000.pt",
+ "grid": {
+  "steps": [
+   25,
+   100,
+   400
+  ],
+  "lr_weights": [
+   1e-05,
+   0.0001
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.venv_ext/
+.hf-office-crc/
+/data/
+checkpoints/
+work/
+work_smoke/
+/results/
+experiments/**/results/
+experiments/**/data/
+logs/
+cache/
+*.pt
+*.npz
+*.log

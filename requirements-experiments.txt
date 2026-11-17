@@ -1,0 +1,13 @@
+# Everything the experiment scripts import, at the versions the results were produced with (Python 3.12).
+# Install torch first, matched to the local CUDA version (https://pytorch.org); then: pip install -r requirements-experiments.txt
+
+huggingface_hub==1.32.0
+matplotlib==3.11.1
+numpy==2.5.2
+pillow==12.3.0
+pyarrow==25.0.1
+scikit-learn==1.9.1
+threadpoolctl==3.7.0
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.17.0

@@ -1,0 +1,2 @@
+# no end-of-line conversion: manifests and frozen files are checked by SHA-256
+* -text
